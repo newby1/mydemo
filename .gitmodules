@@ -1,0 +1,3 @@
+[submodule "mydemo2"]
+	path = mydemo2
+	url = git@github.com:newby1/mydemo2.git
